@@ -1,0 +1,305 @@
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.text h2 {
+  font-family: Readex Pro;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 42px;
+  line-height: 52.5px;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 47px;
+  margin-bottom: 9px;
+  color: #000000;
+  max-width: 780px;
+}
+
+.product {
+  padding-top: 28px;
+}
+
+.two {
+  display: flex;
+}
+
+.text p {
+  font-family: Readex Pro;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 16.8px;
+  letter-spacing: 0%;
+  text-align: center;
+  max-width: 628px;
+  padding-bottom: 50px;
+}
+
+.card {
+  padding: 0px 42px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 4px 35px 0px #00000040;
+}
+
+.bak {
+  padding-bottom: 72px;
+}
+
+.div {
+  padding: 87px 0px;
+}
+
+.two {
+  width: 100%;
+}
+
+.two {
+  display: flex;
+}
+
+.card h2 {
+  font-family: Readex Pro;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 32px;
+  line-height: 38.4px;
+  letter-spacing: 0%;
+  text-align: right;
+  color: black;
+}
+
+.card h6 {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 19.2px;
+  letter-spacing: 0%;
+  text-align: right;
+  color: black;
+}
+
+.pro {
+  padding-bottom: 100px;
+}
+
+.two .card h6 {
+  padding-left: 400px;
+}
+
+.div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.card:hover {
+  transition: all 0.9s;
+  transform: scale(1.05);
+}
+
+.dark .card {
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 4px 35px 0px rgb(104, 104, 107);
+}
+
+.dark .new-cards {
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 4px 35px 0px rgb(104, 104, 107);
+}
+.dark .back-to-top {
+  color: black !important;
+  background-color: white;
+}
+
+.dark .card {
+  background-color: #211e1e;
+}
+
+.news-card {
+  padding-top: 142px;
+}
+
+.old-card {
+  padding-top: 114px;
+}
+
+.img-child-right {
+  display: flex;
+  gap: 16px;
+}
+
+.new-cards {
+  width: 312px;
+  height: 780px;
+  border-radius: 30px;
+  background-color: white;
+}
+
+.img-parent {
+  display: flex;
+  gap: 16px;
+}
+
+.new-cards {
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 4px 35px 0px #00000040;
+}
+
+.new-cards:hover {
+  transition: all 0.9s;
+  transform: scale(1.05);
+}
+
+.new-cards h6 {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 19.2px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+  max-width: 56px;
+}
+
+.dark .new-cards {
+  background-color: #211e1e;
+}
+.new-cards h2 {
+  font-family: Readex Pro;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 32px;
+  line-height: 38.4px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #000000;
+  max-width: 250px;
+}
+
+.new-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.news-card h6 {
+  margin-top: 41px;
+}
+
+.old-card h2 {
+  margin-bottom: 42px;
+}
+
+@media (max-width: 1340px) {
+  .card {
+    width: 100%;
+  }
+
+  .new-cards {
+    width: 100%;
+  }
+
+  .card img {
+    width: 100%;
+  }
+  .new-cards img {
+    width: 100%;
+  }
+
+  .img-parent {
+    flex-wrap: wrap;
+  }
+
+  .news-card h6 {
+    margin-top: 21px;
+  }
+
+  .old-card h2 {
+    margin-bottom: 22px;
+  }
+  .old-card {
+    padding-top: 10px;
+  }
+  .new-cards {
+    width: 90%;
+    height: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .text h2 {
+    font-family: Readex Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 32px;
+    line-height: 42.5px;
+    letter-spacing: 0%;
+    text-align: center;
+    padding-top: 47px;
+    margin-bottom: 9px;
+    color: #000000;
+    max-width: 780px;
+  }
+
+  .card h2 {
+    font-family: Readex Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 38.4px;
+    letter-spacing: 0%;
+    text-align: right;
+    color: black;
+  }
+
+  .card h6 {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 10px;
+    line-height: 19.2px;
+    letter-spacing: 0%;
+    text-align: right;
+    color: black;
+  }
+
+  .new-cards h6 {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 10px;
+    line-height: 10.2px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #000000;
+    max-width: 56px;
+  }
+
+  .new-cards h2 {
+    font-family: Readex Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 24.4px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #000000;
+    max-width: 250px;
+    padding-bottom: 10px;
+  }
+}

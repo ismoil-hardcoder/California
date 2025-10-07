@@ -1,0 +1,54 @@
+.container {
+  max-width: 1500px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+body::-webkit-scrollbar {
+  width: 12px;
+  background-color: grey;
+}
+
+body::-webkit-scrollbar-track {
+  background-color: black;
+}
+
+body::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: aliceblue;
+}
+
+.home-left::selection {
+  background-color: #000;
+  color: #fff;
+  text-shadow: 0 0 5px rgb(149, 127, 127); /* matnga effekt */
+}
+
+.heading {
+  font-size: 20px;
+}
+
+::selection {
+  background-color: rgb(188, 196, 208);
+  color: #000;
+}

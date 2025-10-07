@@ -1,0 +1,173 @@
+.home-section {
+  width: 1600px;
+  background-color: #dce5e2;
+  border-radius: 45px;
+}
+
+.home-section {
+  display: flex;
+  gap: 132px;
+  padding-top: 30px;
+}
+
+.home-left {
+  padding-left: 56px;
+}
+.home-left h1 {
+  font-family: Readex Pro;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 58px;
+  line-height: 69.6px;
+  letter-spacing: 0%;
+  color: black;
+  max-width: 588px;
+  padding-top: 145px;
+  margin-bottom: 19px;
+}
+
+.home-left button:hover {
+  background-color: #000;
+  color: #fff;
+  transition: all 0.7s;
+}
+
+.home-left button {
+  font-family: Inter;
+  border-radius: 200px;
+  padding: 14px 53px;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 21.6px;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  border: 1px solid #000000;
+}
+
+.home-left p {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 19.2px;
+  letter-spacing: 0%;
+  max-width: 565px;
+  margin-bottom: 30px;
+}
+
+body.dark .home-section {
+  background-color: #030417;
+  color: #fff;
+}
+
+.dark .explore {
+  color: black !important;
+  border: 1px solid white;
+}
+
+.dark .explore:hover {
+  color: white !important;
+}
+
+.dark .home-section {
+  box-shadow: 0px 40px 40px 10px;
+}
+
+.dark .home-section {
+  background-color: #111;
+  color: #fff;
+  box-shadow: 0 0 90px rgb(200, 185, 185);
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.home-section {
+  width: 100%;
+}
+
+@media (max-width: 1425px) {
+  .home-section {
+    display: flex;
+    gap: 10px;
+    padding-top: 30px;
+  }
+}
+
+@media (max-width: 1425px) {
+  .home-section {
+    padding-bottom: 30px;
+  }
+  .home {
+    padding: 0px 20px;
+  }
+}
+
+@media (max-width: 1090px) {
+  .home-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-left img {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 880px) {
+  .home-section {
+    padding-left: 0px;
+  }
+}
+@media (max-width: 600px) {
+  .home-left {
+    padding-left: 0; /* ⬅ shu joy asosiy muammo */
+  }
+  .home-left h1 {
+    font-family: Readex Pro;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 36px;
+    line-height: 46.6px;
+    letter-spacing: 0%;
+    color: black;
+    max-width: 588px;
+    padding-top: 45px;
+    margin-bottom: 19px;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .home-left button {
+    font-family: Inter;
+    border-radius: 200px;
+    padding: 10px 37px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    line-height: 20.6px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    border: 1px solid #000000;
+  }
+
+  .home-right img {
+    width: 100%;
+  }
+
+  .home-left p {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 18.2px;
+    letter-spacing: 0%;
+    max-width: 565px;
+    margin-bottom: 28px;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
